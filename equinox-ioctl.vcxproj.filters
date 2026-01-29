@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="entry.cxx" />
+    <ClCompile Include="workspace\core\controller.cpp" />
+    <ClCompile Include="workspace\core\dispatch.cpp" />
+    <ClCompile Include="workspace\memory\phys\physical_memory.cpp" />
+    <ClCompile Include="workspace\memory\virt\virtual_memory.cpp" />
+    <ClCompile Include="workspace\memory\phys\pte.cpp" />
+    <ClCompile Include="workspace\memory\phys\pte.h" />
+    <ClCompile Include="workspace\stealth\hide.cpp" />
+    <ClCompile Include="workspace\stealth\nmi\nmi.cpp" />
+    <ClCompile Include="workspace\stealth\traces\cleaner.cpp" />
+    <ClCompile Include="workspace\stealth\etw.cpp" />
+    <ClCompile Include="workspace\input\mouse.cpp" />
+    <ClCompile Include="impl\kernel_exports.cpp" />
+    <ClCompile Include="impl\pattern_scan.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="workspace\memory\phys\physical_memory.h" />
+    <ClInclude Include="workspace\memory\virt\virtual_memory.h" />
+    <ClInclude Include="workspace\stealth\hide.h" />
+    <ClInclude Include="workspace\stealth\nmi\nmi.h" />
+    <ClInclude Include="workspace\stealth\traces\cleaner.h" />
+    <ClInclude Include="workspace\stealth\etw.h" />
+    <ClInclude Include="workspace\input\mouse.h" />
+    <ClInclude Include="impl\kernel_exports.h" />
+    <ClInclude Include="impl\pattern_scan.h" />
+    <ClInclude Include="impl\string_encryption.h" />
+    <ClInclude Include="impl\stack_spoof.h" />
+    <ClInclude Include="impl\crt.h" />
+    <ClInclude Include="workspace\memory\phys\structures.h" />
+    <ClInclude Include="workspace\device\ioctl_codes.h" />
+    <ClInclude Include="workspace\device\driver_defs.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="impl\module.asm" />
+  </ItemGroup>
+</Project>

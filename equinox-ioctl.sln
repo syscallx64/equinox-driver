@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "equinox-ioctl", "equinox-ioctl.vcxproj", "{1089214B-F7AC-9271-9D12-7A17B5542525}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Debug|ARM64.Build.0 = Debug|ARM64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Debug|x64.ActiveCfg = Debug|x64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Debug|x64.Build.0 = Debug|x64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Debug|x64.Deploy.0 = Debug|x64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Release|ARM64.ActiveCfg = Release|ARM64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Release|ARM64.Build.0 = Release|ARM64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Release|ARM64.Deploy.0 = Release|ARM64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Release|x64.ActiveCfg = Release|x64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Release|x64.Build.0 = Release|x64
+		{1089214B-F7AC-9271-9D12-7A17B5542525}.Release|x64.Deploy.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D8517A7A-DA10-4F59-9B4F-0C2240ED460D}
+	EndGlobalSection
+EndGlobal
